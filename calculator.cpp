@@ -14,3 +14,9 @@ int Calculator::Mul(double a, double b)
 {
     return a * b + 0.5;
 }
+
+int Calculator::AddSquared(double a, double b)
+{
+    int sum = Add(a, b); 
+    return sum * sum;
+}

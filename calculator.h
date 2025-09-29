@@ -7,6 +7,8 @@ class Calculator
         int Add(double, double);
         int Sub(double, double);
         int Mul(double, double);
+        int AddSquared(double, double); // ← новий метод
 };
 
 #endif // CALCULATOR_H
+
